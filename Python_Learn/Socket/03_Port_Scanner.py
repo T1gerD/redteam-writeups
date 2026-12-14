@@ -64,13 +64,3 @@ if __name__ == '__main__':
             print(f"列表如下：{open_ports}")
         else:
             print(f"未发现开放端口")
-
-        # filename = "open_port.txt"
-        # with open(filename, "w", encoding="utf-8") as f:
-        #     for port in open_ports:
-        #         f.write(f"目标 IP：{target_ip}\n")
-        #         f.write(f"扫描范围：{start_port}-{end_port}\n")
-        #         f.write("-"*20 + "\n")
-        #         for p in open_ports:
-        #             f.write(f"端口 {p} 开放\n")
-        #     print(f"\n🎉 扫描结束！结果已保存至{filename}")
